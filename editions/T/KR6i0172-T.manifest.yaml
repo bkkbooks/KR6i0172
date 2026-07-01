@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0172/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0172/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說佛大僧大經
+  identifiers:
+    krp: KR6i0172
+    cbeta: T14n0541
+    cbeta_old_id: T14n0541
+    authorityid: CA0001029
+    json_key: T0541
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0541.xml
+    old_id: T14n0541
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0172_000-T.yaml, hash: 'sha256:3455e2189900b22bfc450fd3cdad8f5fdc739c8884fc6a30511ac4c385bd5e12'}
+  - {seq: 1, filename: KR6i0172_001-T.yaml, hash: 'sha256:3386cdc6e791ad8ec8e71124b9006675fac3329ea5eeb92ce867ff38cbd655af'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0172_000-T.markers.yaml, hash: 'sha256:6fc32e600f0abc858f24954fc3c4365cc1d885d01f7980ba78c7b60e3e49e68b'}
+  - {seq: 1, role: markers, filename: assets/KR6i0172_001-T.markers.yaml, hash: 'sha256:f80231898cb5bbbb8d1e60fb2e5dc4050bcb23355231ed0750b1c669a266846e'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0172_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2823
+  label: 佛說佛大僧大經
+  type: juan
+  level: 1
+hash: sha256:a21d20d1add4fe646e21ba3365d72cef8fc1e61d6118cdce39d0043b4b520c0b
